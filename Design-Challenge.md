@@ -53,11 +53,11 @@ Ontwikkel en ontwerp op basis van het aangeleverde ontwerp het online platform O
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Kim	| [repository](...) | 	[live site](...)
-| Amber	| [repository](...) | 	[live site](...)
-| Julia	| [repository](...) | 	[live site](...)
-| Anouk	| [repository](...) | 	[live site](...)
-| Halima	| [repository](...) | 	[live site](...)
+| Kim	| [repository](https://github.com/kimnikitaschijf/server-side-rendering-server-side-website) | 	[live site](https://server-side-rendering-server-side-website-feus.onrender.com/)
+| Amber	| [repository](https://github.com/ambersr/server-side-rendering-server-side-website) | 	[live site](https://server-side-rendering-server-side-website-v7dd.onrender.com/)
+| Julia	| [repository](https://github.com/julia-stevens/server-side-rendering-server-side-website) | 	[live site](https://server-side-rendering-server-side-w6g6.onrender.com/)
+| Anouk	| [repository](https://github.com/AnoukdeRooij24/server-side-rendering-server-side-website) | 	[live site](https://the-web-is-for-everyone-interactive-9ios.onrender.com/webinars)
+| Halima	| [repository](https://github.com/halie404/server-side-rendering-server-side-website) | 	[~~live site~~](...)
 
 **Sprint 5: Fix The Flow** 
 
