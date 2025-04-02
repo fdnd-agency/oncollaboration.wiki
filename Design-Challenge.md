@@ -36,6 +36,19 @@ Ontwikkel en ontwerp op basis van het aangeleverde ontwerp het online platform O
 
 
 ## Studentenwerk
+
+**Sprint 9: The Web is for Everyone**
+
+|  |  |  | 
+| :--------------- | :--------------- | :--------------- |
+| Kim	| [repository](https://github.com/kimnikitaschijf/the-web-is-for-everyone-interactive-functionality) | 	[live site](https://the-web-is-for-everyone-interactive-eet1.onrender.com/)
+| Amber	| [repository](https://github.com/ambersr/the-web-is-for-everyone-interactive-functionality) | 	[live site](https://the-web-is-for-everyone-interactive-5eue.onrender.com/)
+| Julia	| [repository](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality) | 	[live site](https://the-web-is-for-everyone-interactive-0o97.onrender.com/)
+| Anouk	| [repository](https://github.com/AnoukdeRooij24/the-web-is-for-everyone-interactive-functionality) | 	[live site](https://the-web-is-for-everyone-interactive-f5t9.onrender.com/)
+| Halima	| [repository](https://github.com/halie404/the-web-is-for-everyone-interactive-functionality) | 	[live site](https://the-web-is-for-everyone-interactive-9ios.onrender.com/webinars)
+
+
+
 **Sprint 8: Server-Side Rendering**  
 
 |  |  |  | 
