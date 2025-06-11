@@ -2,8 +2,8 @@
 
 ### 1. Opschonen van bestanden:
 
-- [ ] Verwijder ongebruikte bestanden en mappen uit de repository.
-- [ ] Controleer op testbestanden, tijdelijke bestanden (zoals .DS_Store of node_modules, als ze per ongeluk zijn gepusht) en verwijder deze.
+- [X] Verwijder ongebruikte bestanden en mappen uit de repository.
+- [X] Controleer op testbestanden, tijdelijke bestanden (zoals .DS_Store of node_modules, als ze per ongeluk zijn gepusht) en verwijder deze.
 
 ### 2. Consistente bestandsnamen en structuur:
 
@@ -28,7 +28,7 @@ Een goede documentatie is cruciaal voor de overdraagbaarheid van het project. Co
 Zorg dat de README.md up-to-date is en de volgende informatie bevat:
 
 - [ ] Korte projectbeschrijving: Wat is het doel van het project en wie is de opdrachtgever?
-- [ ]Technische stack: Benoem gebruikte technologieën, zoals SvelteKit, het gekozen headless CMS, en andere belangrijke tools.
+- [ ] Technische stack: Benoem gebruikte technologieën, zoals SvelteKit, het gekozen headless CMS, en andere belangrijke tools.
 - [ ] Installatie-instructies: Een stap-voor-stap uitleg voor het lokaal opzetten van het project. Bijvoorbeeld:
 
 ```js 
