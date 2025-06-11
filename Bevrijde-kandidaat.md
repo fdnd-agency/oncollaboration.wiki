@@ -21,8 +21,8 @@ Een goede documentatie is cruciaal voor de overdraagbaarheid van het project. Co
 
 ### 1. About sectie
 
-- [ ] Zorg in voor een korte beschrijving van het project.
-- [ ] Zorg voor een link naar de live site.
+- [X] Zorg in voor een korte beschrijving van het project.
+- [X] Zorg voor een link naar de live site.
 
 ### 2. README.md:
 Zorg dat de README.md up-to-date is en de volgende informatie bevat:
