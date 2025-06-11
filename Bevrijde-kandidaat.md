@@ -7,8 +7,8 @@
 
 ### 2. Consistente bestandsnamen en structuur:
 
-- [ ] Controleer of alle bestanden en mappen logisch geordend zijn en duidelijke namen hebben.
-- [ ] Zorg voor een consistente structuur binnen de src folder.
+- [X] Controleer of alle bestanden en mappen logisch geordend zijn en duidelijke namen hebben.
+- [X] Zorg voor een consistente structuur binnen de src folder.
 
 ### 3. Branch management:
 
