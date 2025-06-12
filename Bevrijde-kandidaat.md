@@ -72,7 +72,7 @@ Voeg een aparte map toe (bijv. docs/) met technische documentatie:
 
 ### 3. Environment variables (env):
 
-- [ ] Controleer waar nodig, of alle benodigde .env-variabelen duidelijk gedocumenteerd zijn in een .env.example bestand. Bijvoorbeeld:
+- [X] Controleer waar nodig, of alle benodigde .env-variabelen duidelijk gedocumenteerd zijn in een .env.example bestand. Bijvoorbeeld:
 
 ```js 
 API_BASE_URL=https://cms.example.com
