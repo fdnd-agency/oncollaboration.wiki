@@ -113,11 +113,11 @@ M.a.w. er staan geen taken meer open na deze sprint ⚠️
 
 - [X] Geef taken met labels een MoSCoW prioriteit.
 - [X] Voeg andere relevante labels toe aan kaarten (bijv. "Bug", "Feature", "Improvement").
-- [ ] Zorg dat kaarten zonder assignee worden vrijgelaten of duidelijk maken dat ze nog opgepakt moeten worden.
+- [X] Zorg dat kaarten zonder assignee worden vrijgelaten of duidelijk maken dat ze nog opgepakt moeten worden.
 
 ### 4. Documentatie koppelen:
 
-- [ ] Voeg links naar gerelateerde documentatie (bijv. Commits, PR, README of Wiki) toe aan de taken waar nodig.
+- [X] Voeg links naar gerelateerde documentatie (bijv. Commits, PR, README of Wiki) toe aan de taken waar nodig.
 
 ## 6. Handover documenteren
 
