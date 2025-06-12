@@ -38,9 +38,9 @@ npm install
 npm run dev
 ```
 
-- [ ] Belangrijke scripts: Leg uit wat de belangrijkste NPM-scripts zijn, bijvoorbeeld npm run build, npm run dev, en npm run preview.
-- [ ] Link naar live omgeving: Als er een gehoste versie is, voeg de URL toe.
-- [ ] Teamleden: Voeg de namen van de huidige teamleden en hun rol toe, en link naar de GitHub profiles van de teamleden ⚠️
+- [X] Belangrijke scripts: Leg uit wat de belangrijkste NPM-scripts zijn, bijvoorbeeld npm run build, npm run dev, en npm run preview.
+- [X] Link naar live omgeving: Als er een gehoste versie is, voeg de URL toe.
+- [X] Teamleden: Voeg de namen van de huidige teamleden en hun rol toe, en link naar de GitHub profiles van de teamleden ⚠️
 
 ### 3. CONTRIBUTING.md:
 
