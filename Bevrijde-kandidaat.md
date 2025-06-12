@@ -85,8 +85,8 @@ API_KEY=1234567890abcdef
 
 ## 4. Laatste sprint review en feedback
 
-- [ ] Teamcontrole: Laat elk teamlid een laatste check doen van de documentatie en code.
-- [ ] Feedback verwerken: Vraag de opdrachtgever tijdens de sprint review om feedback over de huidige staat van het project (repository en live website) en documenteer opmerkingen voor het volgende team in items in het project board op FDND Agency.
+- [X] Teamcontrole: Laat elk teamlid een laatste check doen van de documentatie en code.
+- [X] Feedback verwerken: Vraag de opdrachtgever tijdens de sprint review om feedback over de huidige staat van het project (repository en live website) en documenteer opmerkingen voor het volgende team in items in het project board op FDND Agency.
 
 ## 5. In- of opruimen en ordenen van het project board op FDND Agency
 
