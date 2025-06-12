@@ -92,20 +92,20 @@ API_KEY=1234567890abcdef
 
 ### 0. Verplaats items naar het FDND Agency Project Board
 
-- [ ] Verplaats zonnodig alle items van het project board van de eigen github repo naar het betreffende project board op FDND Agency
+- [X] Verplaats zonnodig alle items van het project board van de eigen github repo naar het betreffende project board op FDND Agency
 
 ### 1. Voltooide items archiveren:
 
-- [ ] Controleer alle items op het project board.
-- [ ] Verplaats voltooide items naar de kolom "Done" (of een soortgelijke kolom) en sluit deze indien mogelijk.
+- [X] Controleer alle items op het project board.
+- [X] Verplaats voltooide items naar de kolom "Done" (of een soortgelijke kolom) en sluit deze indien mogelijk.
 
 ### 2. Openstaande taken ordenen:
 
 - [ ] Zorg dat openstaande taken duidelijk zijn en verplaats deze naar de ToDo kolom in het FDND Agency project board.
 
-- [ ] Voeg duidelijke beschrijvingen toe aan taken zodat het helder is wat er nog moet gebeuren.
+- [X] Voeg duidelijke beschrijvingen toe aan taken zodat het helder is wat er nog moet gebeuren.
 
-- [ ] Als het goed is staan er geen taken in de "In Progress", "Ready for Review" en "Done" kolommen ⚠️
+- [X] Als het goed is staan er geen taken in de "In Progress", "Ready for Review" en "Done" kolommen ⚠️
 
 M.a.w. er staan geen taken meer open na deze sprint ⚠️
 
