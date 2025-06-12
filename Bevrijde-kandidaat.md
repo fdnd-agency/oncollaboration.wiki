@@ -111,8 +111,8 @@ M.a.w. er staan geen taken meer open na deze sprint ⚠️
 
 ### 3. Labels en assignees bijwerken:
 
-- [ ] Geef taken met labels een MoSCoW prioriteit.
-- [ ] Voeg andere relevante labels toe aan kaarten (bijv. "Bug", "Feature", "Improvement").
+- [X] Geef taken met labels een MoSCoW prioriteit.
+- [X] Voeg andere relevante labels toe aan kaarten (bijv. "Bug", "Feature", "Improvement").
 - [ ] Zorg dat kaarten zonder assignee worden vrijgelaten of duidelijk maken dat ze nog opgepakt moeten worden.
 
 ### 4. Documentatie koppelen:
