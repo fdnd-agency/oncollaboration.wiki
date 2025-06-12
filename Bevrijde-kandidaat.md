@@ -55,10 +55,10 @@ Voeg een bestand toe met richtlijnen voor het bijdragen aan het project:
 
 Voeg een aparte map toe (bijv. docs/) met technische documentatie:
 
-- [ ] Uitleg over hoe de code is gestructureerd.
-- [ ] Beschrijving van belangrijke componenten en hoe ze werken.
-- [ ] Configuratie van het CMS: Welke contenttypes zijn er, hoe zijn ze ingesteld, en hoe werkt de koppeling met de front-end?
-- [ ] Eventuele API-documentatie als er externe API’s worden gebruikt.
+- [X] Uitleg over hoe de code is gestructureerd.
+- [X] Beschrijving van belangrijke componenten en hoe ze werken.
+- [X] Configuratie van het CMS: Welke contenttypes zijn er, hoe zijn ze ingesteld, en hoe werkt de koppeling met de front-end?
+- [X] Eventuele API-documentatie als er externe API’s worden gebruikt.
 
 ## 3. Checklist voor overdraagbaarheid
 
