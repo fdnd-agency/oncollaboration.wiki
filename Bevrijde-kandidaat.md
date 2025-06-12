@@ -27,9 +27,9 @@ Een goede documentatie is cruciaal voor de overdraagbaarheid van het project. Co
 ### 2. README.md:
 Zorg dat de README.md up-to-date is en de volgende informatie bevat:
 
-- [ ] Korte projectbeschrijving: Wat is het doel van het project en wie is de opdrachtgever?
-- [ ] Technische stack: Benoem gebruikte technologieën, zoals SvelteKit, het gekozen headless CMS, en andere belangrijke tools.
-- [ ] Installatie-instructies: Een stap-voor-stap uitleg voor het lokaal opzetten van het project. Bijvoorbeeld:
+- [X] Korte projectbeschrijving: Wat is het doel van het project en wie is de opdrachtgever?
+- [X] Technische stack: Benoem gebruikte technologieën, zoals SvelteKit, het gekozen headless CMS, en andere belangrijke tools.
+- [X] Installatie-instructies: Een stap-voor-stap uitleg voor het lokaal opzetten van het project. Bijvoorbeeld:
 
 ```js 
 git clone [repository-url]
@@ -123,7 +123,7 @@ M.a.w. er staan geen taken meer open na deze sprint ⚠️
 
 Schrijf een korte samenvatting in de repository (bijv. handover.md) waarin jullie het project introduceren aan de volgende groep:
 
-- [ ] Wat is de huidige status van het project?
-- [ ] Wat zijn de belangrijkste features die al werken?
-- [ ] Wat zijn de grootste aandachtspunten of uitdagingen?
-- [ ] Wat wordt aangeraden als eerste stap voor het volgende team?
+- [X] Wat is de huidige status van het project?
+- [X] Wat zijn de belangrijkste features die al werken?
+- [X] Wat zijn de grootste aandachtspunten of uitdagingen?
+- [X] Wat wordt aangeraden als eerste stap voor het volgende team?
