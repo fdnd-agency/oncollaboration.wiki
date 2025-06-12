@@ -81,7 +81,7 @@ API_KEY=1234567890abcdef
 
 ### 4. Dependencies updaten:
 
-- [ ] Controleer of alle npm-dependencies up-to-date zijn en of er geen kwetsbaarheden zijn met npm audit.
+- [X] Controleer of alle npm-dependencies up-to-date zijn en of er geen kwetsbaarheden zijn met npm audit.
 
 ## 4. Laatste sprint review en feedback
 
