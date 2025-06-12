@@ -46,10 +46,10 @@ npm run dev
 
 Voeg een bestand toe met richtlijnen voor het bijdragen aan het project:
 
-- [ ] Hoe nieuwe branches moeten worden aangemaakt (bijv. feature/[naam]).
-- [ ] Hoe commits gemaakt moeten worden (bijv. “Gebruik duidelijke commitberichten in de vorm van: [type]: [beschrijving]”).
-- [ ] Hoe pull requests moeten worden aangemaakt en gereviewd.
-- [ ] Verwijs naar de in het project gebruikte code conventies
+- [X] Hoe nieuwe branches moeten worden aangemaakt (bijv. feature/[naam]).
+- [X] Hoe commits gemaakt moeten worden (bijv. “Gebruik duidelijke commitberichten in de vorm van: [type]: [beschrijving]”).
+- [X] Hoe pull requests moeten worden aangemaakt en gereviewd.
+- [X] Verwijs naar de in het project gebruikte code conventies
 
 ### 4. Technische documentatie:
 
