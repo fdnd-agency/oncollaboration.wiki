@@ -64,7 +64,7 @@ Voeg een aparte map toe (bijv. docs/) met technische documentatie:
 
 ### 1. Werkt de code lokaal?
 
-- [ ] Test of een nieuwe ontwikkelaar de repository zonder problemen kan clonen, installeren en starten.
+- [X] Test of een nieuwe ontwikkelaar de repository zonder problemen kan clonen, installeren en starten.
 
 ### 2. Is de live omgeving up-to-date?
 
@@ -101,7 +101,7 @@ API_KEY=1234567890abcdef
 
 ### 2. Openstaande taken ordenen:
 
-- [ ] Zorg dat openstaande taken duidelijk zijn en verplaats deze naar de ToDo kolom in het FDND Agency project board.
+- [X] Zorg dat openstaande taken duidelijk zijn en verplaats deze naar de ToDo kolom in het FDND Agency project board.
 
 - [X] Voeg duidelijke beschrijvingen toe aan taken zodat het helder is wat er nog moet gebeuren.
 
